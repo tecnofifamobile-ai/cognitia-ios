@@ -1,39 +1,55 @@
 {
-  "name": "Cognitia by Avensia",
-  "identifier": "com.avensia.cognitia.source",
-  "subtitle": "Fuente de pruebas de Cognitia para iPad",
-  "description": "Compilaciones de prueba de Cognitia (F0). Solo datos ficticios.",
-  "apps": [
-    {
-      "name": "Cognitia",
-      "bundleIdentifier": "com.avensia.cognitia",
-      "developerName": "Avensia",
-      "subtitle": "Aprendizaje interactivo",
-      "localizedDescription": "Compilación de pruebas de F0: prototipo de gráfica interactiva y entrada matemática.",
-      "iconURL": "https://raw.githubusercontent.com/tecnofifamobile-ai/cognitia-ios/main/icon.png",
-      "tintColor": "3B5BDB",
-      "version": "1.0",
-      "versionDate": "2026-12-06",
-      "versionDescription": "Primera compilación de F0.",
-      "downloadURL": "https://github.com/tecnofifamobile-ai/cognitia-ios/releases/download/v1.0-1/Cognitia-1.0-1.ipa",
-      "size": 3145290,
-      "versions": [
-        {
-          "version": "1.0",
-          "buildVersion": "1",
-          "date": "2026-12-06",
-          "localizedDescription": "Primera compilación de F0: prototipo de gráfica interactiva y entrada matemática.",
-          "downloadURL": "https://github.com/tecnofifamobile-ai/cognitia-ios/releases/download/v1.0-1/Cognitia-1.0-1.ipa",
-          "size": 3145290,
-          "sha256": "824c543f0f0384d4eda5722033837ffc1852a5f7332c616f19d03e58d258df70",
-          "minOSVersion": "16.4"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      }
-    }
-  ],
-  "news": []
+    "name":  "Cognitia by Avensia",
+    "identifier":  "com.avensia.cognitia.source",
+    "subtitle":  "Fuente de pruebas de Cognitia para iPad",
+    "description":  "Compilaciones de prueba de Cognitia (F0). Solo datos ficticios.",
+    "apps":  [
+                 {
+                     "name":  "Cognitia",
+                     "bundleIdentifier":  "com.avensia.cognitia",
+                     "developerName":  "Avensia",
+                     "subtitle":  "Aprendizaje interactivo",
+                     "localizedDescription":  "CompilaciÃ³n de pruebas de F0: prototipo de grÃ¡fica interactiva y entrada matemÃ¡tica.",
+                     "iconURL":  "https://raw.githubusercontent.com/tecnofifamobile-ai/cognitia-ios/main/icon.png",
+                     "tintColor":  "3B5BDB",
+                     "version":  "1.0",
+                     "versionDate":  "2026-12-07",
+                     "versionDescription":  "Nueva portada con escenario interactivo, tipografía Lora y DM Sans, contraste AA y carga más rápida.",
+                     "downloadURL":  "https://github.com/tecnofifamobile-ai/cognitia-ios/releases/download/v1.0-2/Cognitia-1.0-2.ipa",
+                     "size":  3309399,
+                     "versions":  [
+                                      {
+                                          "version":  "1.0",
+                                          "buildVersion":  "2",
+                                          "date":  "2026-12-07",
+                                          "localizedDescription":  "Nueva portada con escenario interactivo, tipografía Lora y DM Sans, contraste AA y carga más rápida.",
+                                          "downloadURL":  "https://github.com/tecnofifamobile-ai/cognitia-ios/releases/download/v1.0-2/Cognitia-1.0-2.ipa",
+                                          "size":  3309399,
+                                          "sha256":  "643b3c57c8c194be3305b8b7d141ae88b47cc0d3b4d799433b8ab075e16051a6",
+                                          "minOSVersion":  "16.4"
+                                      },
+                                      {
+                                          "version":  "1.0",
+                                          "buildVersion":  "1",
+                                          "date":  "2026-12-06",
+                                          "localizedDescription":  "Primera compilaciÃ³n de F0: prototipo de grÃ¡fica interactiva y entrada matemÃ¡tica.",
+                                          "downloadURL":  "https://github.com/tecnofifamobile-ai/cognitia-ios/releases/download/v1.0-1/Cognitia-1.0-1.ipa",
+                                          "size":  3145290,
+                                          "sha256":  "824c543f0f0384d4eda5722033837ffc1852a5f7332c616f19d03e58d258df70",
+                                          "minOSVersion":  "16.4"
+                                      }
+                                  ],
+                     "appPermissions":  {
+                                            "entitlements":  [
+
+                                                             ],
+                                            "privacy":  {
+
+                                                        }
+                                        }
+                 }
+             ],
+    "news":  [
+
+             ]
 }
